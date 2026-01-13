@@ -88,3 +88,13 @@ References
     in: Proceedings of the 32nd International Conference on 
     Automated Planning and Scheduling, ICAPS 2022.
     
+
+Future Work
+=============
+Extension: Dynamic Traffic Integration
+
+Aim: Handle real-time traffic incidents (e.g., accidents, road construction).
+
+Strategy: Implement a dynamic overlay to override pre-computed/compressed TTFs during query time.
+
+Technical Goal: Use MBR-based pruning to quickly bypass congested regions without re-compressing the entire graph.
